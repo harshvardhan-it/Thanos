@@ -1,0 +1,250 @@
+@import "tailwindcss";
+
+:root {
+  /* Single base hue for the entire application, including transparent R3F canvases. */
+  --bg-base: #0b0a0c;
+  --bg-base-rgb: 11, 10, 12;
+  --bg-void: var(--bg-base);
+  --bg-obsidian: var(--bg-base);
+  --bg-vault: var(--bg-base);
+  --gold-atelier: #c6a15b;
+  --gold-soft: rgba(198, 161, 91, 0.24);
+  --surface-glass: rgba(var(--bg-base-rgb), 0.78);
+  --surface-metallic: linear-gradient(155deg, rgba(var(--bg-base-rgb), 0.94), rgba(var(--bg-base-rgb), 0.98));
+  --border-hairline: rgba(248, 239, 228, 0.14);
+  --border-metallic: rgba(198, 161, 91, 0.34);
+  --text-primary: #f8efe4;
+  --text-secondary: rgba(248, 239, 228, 0.62);
+  --text-muted: rgba(248, 239, 228, 0.45);
+
+  --stone-mind: #f5d51b;
+  --stone-reality: #d83232;
+  --stone-space: #2379f5;
+  --stone-soul: #f08a2d;
+  --stone-time: #22c55e;
+  --stone-power: #a848f5;
+
+  --font-serif: "Newsreader", Georgia, serif;
+  --font-display: "Space Grotesk", system-ui, sans-serif;
+  --font-sans: "Inter", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+  background-color: var(--bg-base);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+}
+
+header,
+footer,
+main {
+  background-color: var(--bg-base);
+}
+
+.font-serif-editorial {
+  font-family: var(--font-serif);
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono-code {
+  font-family: var(--font-mono);
+}
+
+/* Cosmic obsidian vault atmosphere. Keep the base hue; the only light is a
+   restrained gold wash so the page and the transparent R3F canvas share one base. */
+.thanos-atmosphere {
+  background:
+    radial-gradient(ellipse 70% 48% at 50% 0%, rgba(198, 161, 91, 0.07), transparent 72%),
+    var(--bg-base);
+}
+
+.metallic-shell {
+  background: var(--surface-metallic);
+  border: 1px solid var(--border-hairline);
+  box-shadow:
+    inset 0 1px 0 rgba(198, 161, 91, 0.18),
+    0 24px 60px rgba(0, 0, 0, 0.72);
+  backdrop-filter: blur(20px);
+}
+
+/* Expanded command dock: let the stone chambers show through instead of
+   burying them under an opaque slab. */
+.command-expanded-shell {
+  --surface-metallic: rgba(var(--bg-base-rgb), 0.56);
+  backdrop-filter: blur(4px);
+}
+
+.glass-pill {
+  background: rgba(var(--bg-base-rgb), 0.76);
+  border: 1px solid rgba(248, 239, 228, 0.16);
+  box-shadow: inset 0 1px 0 rgba(248, 239, 228, 0.06);
+  backdrop-filter: blur(12px);
+}
+
+/* R3F canvases fall back to 300x150 before their wrapper is measured. The Atelier
+   canvas is a full-viewport surface, so force it to fill its parent after resize. */
+canvas {
+  display: block;
+  width: 100% !important;
+  height: 100% !important;
+}
+
+.atelier-shade-desktop {
+  background: linear-gradient(
+    90deg,
+    rgba(var(--bg-base-rgb), 0.96) 0%,
+    rgba(var(--bg-base-rgb), 0.88) 32%,
+    rgba(var(--bg-base-rgb), 0.36) 50%,
+    rgba(var(--bg-base-rgb), 0.04) 68%
+  );
+}
+
+.atelier-shade-mobile {
+  background: linear-gradient(
+    180deg,
+    rgba(var(--bg-base-rgb), 0.08) 0%,
+    rgba(var(--bg-base-rgb), 0.32) 42%,
+    rgba(var(--bg-base-rgb), 0.94) 60%,
+    rgba(var(--bg-base-rgb), 0.98) 100%
+  );
+}
+
+/* Markdown & Code highlight theme tuned for Obsidian UI */
+.thanos-prose pre {
+  margin: 0.75rem 0;
+  overflow-x: auto;
+  border-radius: 0.75rem;
+  border: 1px solid rgba(248, 239, 228, 0.1);
+  background: rgba(var(--bg-base-rgb), 0.92);
+  padding: 0.9rem 1rem;
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  line-height: 1.55;
+}
+
+.thanos-prose code {
+  font-family: var(--font-mono);
+}
+
+.thanos-prose :not(pre) > code {
+  border-radius: 0.35rem;
+  background: rgba(248, 239, 228, 0.09);
+  padding: 0.12rem 0.38rem;
+  font-size: 0.82em;
+  color: #f8efe4;
+}
+
+.thanos-prose p + p {
+  margin-top: 0.65rem;
+}
+
+.thanos-prose {
+  overflow-wrap: anywhere;
+}
+
+.thanos-prose table {
+  width: 100%;
+  margin: 0.85rem 0;
+  border-collapse: separate;
+  border-spacing: 0;
+  font-size: 0.82rem;
+  line-height: 1.5;
+}
+
+.thanos-prose thead th {
+  border-bottom: 1px solid rgba(198, 161, 91, 0.38);
+  background: rgba(198, 161, 91, 0.09);
+  padding: 0.55rem 0.6rem;
+  text-align: left;
+  font-weight: 600;
+  color: #f8efe4;
+  vertical-align: top;
+}
+
+.thanos-prose tbody td {
+  border-bottom: 1px solid rgba(248, 239, 228, 0.1);
+  padding: 0.55rem 0.6rem;
+  color: rgba(248, 239, 228, 0.86);
+  vertical-align: top;
+}
+
+.thanos-prose tbody tr:nth-child(even) {
+  background: rgba(248, 239, 228, 0.025);
+}
+
+.thanos-prose tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+.thanos-prose ul,
+.thanos-prose ol {
+  margin: 0.5rem 0 0.5rem 1.25rem;
+}
+
+.thanos-prose ul {
+  list-style-type: disc;
+}
+
+.thanos-prose ol {
+  list-style-type: decimal;
+}
+
+.hljs-keyword,
+.hljs-selector-tag {
+  color: #8b48e8;
+}
+.hljs-string,
+.hljs-attr {
+  color: #32b86a;
+}
+.hljs-number,
+.hljs-literal {
+  color: #f5d51b;
+}
+.hljs-title,
+.hljs-function {
+  color: #2379f5;
+}
+.hljs-comment {
+  color: rgba(248, 239, 228, 0.45);
+  font-style: italic;
+}
+
+/* Subtle custom scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(198, 161, 91, 0.25);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(198, 161, 91, 0.45);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}

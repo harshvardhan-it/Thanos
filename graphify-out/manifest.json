@@ -1,0 +1,662 @@
+{
+  ".github/workflows/ci.yml": {
+    "mtime": 1797490768.313037,
+    "seen": 1797680722.8846269,
+    "ast_hash": "f462506f085e5435be8af09e45de03cc",
+    "semantic_hash": ""
+  },
+  "backend/app/__init__.py": {
+    "mtime": 1797426444.1533985,
+    "seen": 1797680722.8846269,
+    "ast_hash": "15234f6f09ea8f4bf378d978500c60a8",
+    "semantic_hash": ""
+  },
+  "backend/app/api/__init__.py": {
+    "mtime": 1797426591.1707008,
+    "seen": 1797680722.8846269,
+    "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "semantic_hash": ""
+  },
+  "backend/app/api/routes/__init__.py": {
+    "mtime": 1797426591.1749468,
+    "seen": 1797680722.8846269,
+    "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "semantic_hash": ""
+  },
+  "backend/app/api/routes/chat.py": {
+    "mtime": 1797428365.262669,
+    "seen": 1797680722.8846269,
+    "ast_hash": "d359894e15e322a39e5b6dd0ce8306ae",
+    "semantic_hash": ""
+  },
+  "backend/app/api/routes/conversations.py": {
+    "mtime": 1797428311.9480417,
+    "seen": 1797680722.8846269,
+    "ast_hash": "b63576d92eaf453a5d118869fb4ce056",
+    "semantic_hash": ""
+  },
+  "backend/app/api/routes/health.py": {
+    "mtime": 1797490366.7958665,
+    "seen": 1797680722.8846269,
+    "ast_hash": "edc0f473ef543c6f5f39c87dfab0c0b6",
+    "semantic_hash": ""
+  },
+  "backend/app/api/routes/models.py": {
+    "mtime": 1797490408.1899178,
+    "seen": 1797680722.8846269,
+    "ast_hash": "9d7a5cd1b674b31039c5dea476eda219",
+    "semantic_hash": ""
+  },
+  "backend/app/api/routes/monitoring.py": {
+    "mtime": 1797428383.5764515,
+    "seen": 1797680722.8846269,
+    "ast_hash": "65604c864751c480c2d2ac937a7d74ee",
+    "semantic_hash": ""
+  },
+  "backend/app/api/routes/providers.py": {
+    "mtime": 1797428383.397455,
+    "seen": 1797680722.8846269,
+    "ast_hash": "a7bee4d5024c81dbe7c5421f630ea94e",
+    "semantic_hash": ""
+  },
+  "backend/app/api/routes/stones.py": {
+    "mtime": 1797426452.9963522,
+    "seen": 1797680722.8846269,
+    "ast_hash": "7766bad7270721960826e6f73512ce4e",
+    "semantic_hash": ""
+  },
+  "backend/app/conversations/__init__.py": {
+    "mtime": 1797428311.848997,
+    "seen": 1797680722.8846269,
+    "ast_hash": "552ba3f164be048bd6023680526fb7dc",
+    "semantic_hash": ""
+  },
+  "backend/app/conversations/service.py": {
+    "mtime": 1797428311.9001603,
+    "seen": 1797680722.8846269,
+    "ast_hash": "585edddf626b6d0ae06d14e09e33c77f",
+    "semantic_hash": ""
+  },
+  "backend/app/core/__init__.py": {
+    "mtime": 1797426591.1562893,
+    "seen": 1797680722.8846269,
+    "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "semantic_hash": ""
+  },
+  "backend/app/core/config.py": {
+    "mtime": 1797490366.0167906,
+    "seen": 1797680722.8846269,
+    "ast_hash": "eb0c59a7c6f5c420ad221a7063436cc4",
+    "semantic_hash": ""
+  },
+  "backend/app/core/database.py": {
+    "mtime": 1797428311.7322223,
+    "seen": 1797680722.8846269,
+    "ast_hash": "a0a533c27c8b78dfb1db6f1d3ee4be1e",
+    "semantic_hash": ""
+  },
+  "backend/app/core/middleware.py": {
+    "mtime": 1797428394.4640698,
+    "seen": 1797680722.8846269,
+    "ast_hash": "f85a4d8ed899587b22e54d18703d61e9",
+    "semantic_hash": ""
+  },
+  "backend/app/core/security.py": {
+    "mtime": 1797427179.6949365,
+    "seen": 1797680722.8846269,
+    "ast_hash": "3844ccc1b8b9fe7020dea3bcfa2e20af",
+    "semantic_hash": ""
+  },
+  "backend/app/main.py": {
+    "mtime": 1797490407.7735538,
+    "seen": 1797680722.8846269,
+    "ast_hash": "2fcee7237952fe25d3fc96e83618ac81",
+    "semantic_hash": ""
+  },
+  "backend/app/monitoring/__init__.py": {
+    "mtime": 1797428383.451954,
+    "seen": 1797680722.8846269,
+    "ast_hash": "80fcfd56e6a271a90e8fc97d3944afcd",
+    "semantic_hash": ""
+  },
+  "backend/app/monitoring/health_monitor.py": {
+    "mtime": 1797428383.5196826,
+    "seen": 1797680722.8846269,
+    "ast_hash": "460bbbe34e4f6fc4920a60dba1b9b38c",
+    "semantic_hash": ""
+  },
+  "backend/app/orchestration/__init__.py": {
+    "mtime": 1797427955.6930282,
+    "seen": 1797680722.8846269,
+    "ast_hash": "7ed9d39e07c3cf843c2064d0e149249a",
+    "semantic_hash": ""
+  },
+  "backend/app/orchestration/capability_detector.py": {
+    "mtime": 1797427955.716659,
+    "seen": 1797680722.8846269,
+    "ast_hash": "82289ff86fee715fff73db1b12a3adc6",
+    "semantic_hash": ""
+  },
+  "backend/app/orchestration/circuit_breaker.py": {
+    "mtime": 1797428383.2789652,
+    "seen": 1797680722.8846269,
+    "ast_hash": "921619b15c8922c8761bdc5245181ebf",
+    "semantic_hash": ""
+  },
+  "backend/app/orchestration/engine.py": {
+    "mtime": 1797428365.1979825,
+    "seen": 1797680722.8846269,
+    "ast_hash": "3b86c42139105e3e2185ae9d0101abbf",
+    "semantic_hash": ""
+  },
+  "backend/app/orchestration/failover_manager.py": {
+    "mtime": 1797428333.4997537,
+    "seen": 1797680722.8846269,
+    "ast_hash": "61f60966b8306c73ea08b45b52bec34b",
+    "semantic_hash": ""
+  },
+  "backend/app/orchestration/synthesizer.py": {
+    "mtime": 1797427994.3145223,
+    "seen": 1797680722.8846269,
+    "ast_hash": "13cdaef058a3f33e6395f84957100b8a",
+    "semantic_hash": ""
+  },
+  "backend/app/orchestration/task_router.py": {
+    "mtime": 1797427974.4513788,
+    "seen": 1797680722.8846269,
+    "ast_hash": "e582ef1d03b2a35ebceb47c9daf99352",
+    "semantic_hash": ""
+  },
+  "backend/app/providers/__init__.py": {
+    "mtime": 1797427217.2449312,
+    "seen": 1797680722.8846269,
+    "ast_hash": "3015f4df3807a3e3dfc75378a4b2118b",
+    "semantic_hash": ""
+  },
+  "backend/app/providers/base.py": {
+    "mtime": 1797690430.9283705,
+    "seen": 1797691023.106747,
+    "ast_hash": "a329902762c051af0f564ed1fdbfc0a2",
+    "semantic_hash": ""
+  },
+  "backend/app/providers/config_manager.py": {
+    "mtime": 1797428383.348461,
+    "seen": 1797680722.8846269,
+    "ast_hash": "ed1c0468b9acdef72b85eca2f9891a68",
+    "semantic_hash": ""
+  },
+  "backend/app/providers/huggingface.py": {
+    "mtime": 1797427217.2266567,
+    "seen": 1797680722.8846269,
+    "ast_hash": "7b75ce6be9f4575888fc6a5bc1faa77d",
+    "semantic_hash": ""
+  },
+  "backend/app/providers/nvidia_nim.py": {
+    "mtime": 1797427217.1805427,
+    "seen": 1797680722.8846269,
+    "ast_hash": "02867fbc81f44e4aee42d2a157f43aec",
+    "semantic_hash": ""
+  },
+  "backend/app/providers/openrouter.py": {
+    "mtime": 1797690654.8281317,
+    "seen": 1797691023.1077468,
+    "ast_hash": "d31534f3ec11a6c3d02ea12e21c3bb9d",
+    "semantic_hash": ""
+  },
+  "backend/app/registry/__init__.py": {
+    "mtime": 1797427238.5262713,
+    "seen": 1797680722.8846269,
+    "ast_hash": "208aaa1d32e6326a8a5c7e167a920274",
+    "semantic_hash": ""
+  },
+  "backend/app/registry/seeder.py": {
+    "mtime": 1797690436.2670524,
+    "seen": 1797691023.1087472,
+    "ast_hash": "86dddc02db17c410b56f194fc3d5550b",
+    "semantic_hash": ""
+  },
+  "backend/app/registry/service.py": {
+    "mtime": 1797690450.0738034,
+    "seen": 1797691023.1087472,
+    "ast_hash": "a90daeadec145d7671e6355b9a947f2c",
+    "semantic_hash": ""
+  },
+  "backend/app/schemas/__init__.py": {
+    "mtime": 1797426591.1957803,
+    "seen": 1797680722.8846269,
+    "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "semantic_hash": ""
+  },
+  "backend/app/schemas/conversations.py": {
+    "mtime": 1797428311.786311,
+    "seen": 1797680722.8846269,
+    "ast_hash": "cc0b5487120b404877c0c84eda66f1f1",
+    "semantic_hash": ""
+  },
+  "backend/app/schemas/execution.py": {
+    "mtime": 1797428333.448203,
+    "seen": 1797680722.8846269,
+    "ast_hash": "fb9892375bed045f47b0e05fad19f891",
+    "semantic_hash": ""
+  },
+  "backend/app/schemas/models.py": {
+    "mtime": 1797427179.7430048,
+    "seen": 1797680722.8846269,
+    "ast_hash": "de83466af839b96f107b01f1ecc29167",
+    "semantic_hash": ""
+  },
+  "backend/app/schemas/providers.py": {
+    "mtime": 1797427179.7168934,
+    "seen": 1797680722.8846269,
+    "ast_hash": "96566521a644f642755eafd7b1baa0e4",
+    "semantic_hash": ""
+  },
+  "backend/app/schemas/stones.py": {
+    "mtime": 1797426444.186798,
+    "seen": 1797680722.8846269,
+    "ast_hash": "99703952d580bfeb68c497dba12255d7",
+    "semantic_hash": ""
+  },
+  "backend/app/schemas/system.py": {
+    "mtime": 1797426444.199159,
+    "seen": 1797680722.8846269,
+    "ast_hash": "2b30b3a5f1d8955c527078f8734b6a8f",
+    "semantic_hash": ""
+  },
+  "backend/models/thanors_roster.json": {
+    "mtime": 1797690861.576573,
+    "seen": 1797691023.1097472,
+    "ast_hash": "05e00d859378d56e331eb876e3f63534",
+    "semantic_hash": ""
+  },
+  "backend/tests/test_health.py": {
+    "mtime": 1797426453.0197184,
+    "seen": 1797680722.8846269,
+    "ast_hash": "2e171e1394a4729773b1423b428dc688",
+    "semantic_hash": ""
+  },
+  "backend/tests/test_phase3_providers_and_registry.py": {
+    "mtime": 1797427256.6186705,
+    "seen": 1797680722.8846269,
+    "ast_hash": "cba0c67d8cf25d89a1286adf187b6eb4",
+    "semantic_hash": ""
+  },
+  "backend/tests/test_phase4_orchestration.py": {
+    "mtime": 1797428547.7758424,
+    "seen": 1797680722.8846269,
+    "ast_hash": "477e0d3b72de497b5e01f4614d7c50ee",
+    "semantic_hash": ""
+  },
+  "backend/tests/test_phase5_reliability.py": {
+    "mtime": 1797428484.3777995,
+    "seen": 1797680722.8846269,
+    "ast_hash": "3f74b4f86ff08ec7c844d8fc21f046e1",
+    "semantic_hash": ""
+  },
+  "backend/tests/test_phase6_config_seeder_and_secrets.py": {
+    "mtime": 1797490976.1819997,
+    "seen": 1797680722.8846269,
+    "ast_hash": "d3cb78f966613d15195f14c0d467a8eb",
+    "semantic_hash": ""
+  },
+  "frontend/package.json": {
+    "mtime": 1797435368.497029,
+    "seen": 1797680722.8846269,
+    "ast_hash": "6f9083f0023d0e97339f0b090700bbfa",
+    "semantic_hash": ""
+  },
+  "frontend/scripts/build_stones.py": {
+    "mtime": 1797438500.398875,
+    "seen": 1797680722.8846269,
+    "ast_hash": "aa7955e67442be9990c7958edd94391f",
+    "semantic_hash": ""
+  },
+  "frontend/src/App.test.tsx": {
+    "mtime": 1797691244.3026621,
+    "seen": 1797691400.6300666,
+    "ast_hash": "999b6a30414b88e37bfa73a70d88890b",
+    "semantic_hash": ""
+  },
+  "frontend/src/App.tsx": {
+    "mtime": 1797770838.4843786,
+    "seen": 1797771082.4578874,
+    "ast_hash": "97cca6d1f5e8fc463270db851a7c013a",
+    "semantic_hash": ""
+  },
+  "frontend/src/components/ChatThread.tsx": {
+    "mtime": 1797690542.238971,
+    "seen": 1797691023.1145887,
+    "ast_hash": "fba371ad875acec9fdaea396860a8696",
+    "semantic_hash": ""
+  },
+  "frontend/src/components/ChatWorkbench.tsx": {
+    "mtime": 1797691244.3036664,
+    "seen": 1797691400.6310666,
+    "ast_hash": "d97aad26ce90e0b1c3b357580469141b",
+    "semantic_hash": ""
+  },
+  "frontend/src/components/CommandSurface.tsx": {
+    "mtime": 1797690528.3819962,
+    "seen": 1797691023.1145887,
+    "ast_hash": "fd923f7150c329f14faef7a4041581ab",
+    "semantic_hash": ""
+  },
+  "frontend/src/components/GauntletStage.tsx": {
+    "mtime": 1797691269.2746599,
+    "seen": 1797691400.6310666,
+    "ast_hash": "afefb65047e2b0568e1ac9434838c8b0",
+    "semantic_hash": ""
+  },
+  "frontend/src/components/HistorySidebar.tsx": {
+    "mtime": 1797604180.1311297,
+    "seen": 1797680722.8846269,
+    "ast_hash": "8359510d962f3686c8005d2ddc588571",
+    "semantic_hash": ""
+  },
+  "frontend/src/components/ProviderDrawer.tsx": {
+    "mtime": 1797690635.3560221,
+    "seen": 1797691023.115587,
+    "ast_hash": "e3ed7fee1b2123f70682bfd3932f3230",
+    "semantic_hash": ""
+  },
+  "frontend/src/components/StoneAlcoveCard.tsx": {
+    "mtime": 1797770838.4799695,
+    "seen": 1797771082.4598897,
+    "ast_hash": "0c9780147013941a1b26857099fddcfa",
+    "semantic_hash": ""
+  },
+  "frontend/src/components/StoneDetailPanel.tsx": {
+    "mtime": 1797690533.3354285,
+    "seen": 1797691023.115587,
+    "ast_hash": "66efebb1e93a9766363608c659e417cc",
+    "semantic_hash": ""
+  },
+  "frontend/src/components/StoneShowcase.tsx": {
+    "mtime": 1797770855.1106672,
+    "seen": 1797771082.4598897,
+    "ast_hash": "09e0e54a8fcec6815b5b26467a1cb6b3",
+    "semantic_hash": ""
+  },
+  "frontend/src/components/useModalDialog.ts": {
+    "mtime": 1797494059.736672,
+    "seen": 1797680722.8846269,
+    "ast_hash": "1b90c9d5c6948106fe88a16a57575bbc",
+    "semantic_hash": ""
+  },
+  "frontend/src/data/stoneLore.ts": {
+    "mtime": 1797611309.048324,
+    "seen": 1797680722.8846269,
+    "ast_hash": "5fc21ad62a3200c9574b0c836c308762",
+    "semantic_hash": ""
+  },
+  "frontend/src/data/stoneModelPreferences.test.ts": {
+    "mtime": 1797690894.5525646,
+    "seen": 1797691023.1165879,
+    "ast_hash": "1aa800a5699e9a54994f9e557f2f8698",
+    "semantic_hash": ""
+  },
+  "frontend/src/data/stoneModelPreferences.ts": {
+    "mtime": 1797519668.2142868,
+    "seen": 1797680722.8846269,
+    "ast_hash": "0eb6b1075f032c3e83b214d874c800f4",
+    "semantic_hash": ""
+  },
+  "frontend/src/data/stonesFallback.ts": {
+    "mtime": 1797611412.5527322,
+    "seen": 1797680722.8846269,
+    "ast_hash": "b84ed4ecfe2c25459f18c0acb33ba2dd",
+    "semantic_hash": ""
+  },
+  "frontend/src/lib/api.ts": {
+    "mtime": 1797428408.1056004,
+    "seen": 1797680722.8846269,
+    "ast_hash": "f9d865ac8114c1c7cc81316d5a28d8f3",
+    "semantic_hash": ""
+  },
+  "frontend/src/main.tsx": {
+    "mtime": 1797426540.4190753,
+    "seen": 1797680722.8846269,
+    "ast_hash": "c062641f4fcc9174584f69466c0ab4e4",
+    "semantic_hash": ""
+  },
+  "frontend/src/test/setup.ts": {
+    "mtime": 1797426485.511851,
+    "seen": 1797680722.8846269,
+    "ast_hash": "994c5bf3f0f8742b450d0ab09b0d6bb9",
+    "semantic_hash": ""
+  },
+  "frontend/src/three/AtelierCameraController.tsx": {
+    "mtime": 1797605018.8941336,
+    "seen": 1797680722.8846269,
+    "ast_hash": "a2e70960526e2088340ddf715a5965c1",
+    "semantic_hash": ""
+  },
+  "frontend/src/three/AtelierCollectionStage.tsx": {
+    "mtime": 1797686901.614823,
+    "seen": 1797687023.392672,
+    "ast_hash": "ce1b1e4481c6440119d9b8b1adf07457",
+    "semantic_hash": ""
+  },
+  "frontend/src/three/ChamberVault.tsx": {
+    "mtime": 1797680310.0410397,
+    "seen": 1797680722.8846269,
+    "ast_hash": "83fde83e56858f5ab2a3533cc9373cab",
+    "semantic_hash": ""
+  },
+  "frontend/src/three/CosmicAtelierCanvas.tsx": {
+    "mtime": 1797680135.394371,
+    "seen": 1797680722.8846269,
+    "ast_hash": "d67c4c26242f831436d9356ee87c0de7",
+    "semantic_hash": ""
+  },
+  "frontend/src/three/ExecutionAtmosphere.tsx": {
+    "mtime": 1797680419.6973667,
+    "seen": 1797680722.8846269,
+    "ast_hash": "a23c0308f584a8248cdfe797e302d99e",
+    "semantic_hash": ""
+  },
+  "frontend/src/three/assetManifest.ts": {
+    "mtime": 1797441780.042812,
+    "seen": 1797680722.8846269,
+    "ast_hash": "0793b9ed93db070df6fc509a516c94a8",
+    "semantic_hash": ""
+  },
+  "frontend/src/three/capabilities.ts": {
+    "mtime": 1797429626.0488975,
+    "seen": 1797680722.8846269,
+    "ast_hash": "4c41abfac6e4400bcae972823b1885aa",
+    "semantic_hash": ""
+  },
+  "frontend/src/three/chamberLayout.test.ts": {
+    "mtime": 1797680499.8743885,
+    "seen": 1797680722.8846269,
+    "ast_hash": "af1a4683cd025c716f5b2a989a706b8c",
+    "semantic_hash": ""
+  },
+  "frontend/src/three/chamberLayout.ts": {
+    "mtime": 1797680338.815707,
+    "seen": 1797680722.8846269,
+    "ast_hash": "36c497d8257c236927dd320b6366cb3d",
+    "semantic_hash": ""
+  },
+  "frontend/src/three/executionPlacementQueue.ts": {
+    "mtime": 1797490510.8182614,
+    "seen": 1797680722.8846269,
+    "ast_hash": "c65c767a4898e9d663bae91502fbe56a",
+    "semantic_hash": ""
+  },
+  "frontend/src/three/gauntlet/GauntletEffects.tsx": {
+    "mtime": 1797606394.2522743,
+    "seen": 1797680722.8846269,
+    "ast_hash": "21f59b4e41da5c709321fb410e172aaf",
+    "semantic_hash": ""
+  },
+  "frontend/src/three/gauntlet/GauntletMesh.tsx": {
+    "mtime": 1797607634.3862803,
+    "seen": 1797680722.8846269,
+    "ast_hash": "6a3ac3d2e198c6c72db68254743fadcb",
+    "semantic_hash": ""
+  },
+  "frontend/src/three/gauntlet/GauntletSnapAnimation.tsx": {
+    "mtime": 1797607364.5851421,
+    "seen": 1797680722.8846269,
+    "ast_hash": "bcc4e28f35e7d7c79f59c312990f022f",
+    "semantic_hash": ""
+  },
+  "frontend/src/three/gauntlet/buildGauntlet.ts": {
+    "mtime": 1797486965.4136844,
+    "seen": 1797680722.8846269,
+    "ast_hash": "a69ea1b88e4e82782b8122ccd7be90f2",
+    "semantic_hash": ""
+  },
+  "frontend/src/three/gauntlet/gauntletRig.test.ts": {
+    "mtime": 1797490737.7462537,
+    "seen": 1797680722.8846269,
+    "ast_hash": "9fcceec0d581eaeca74779610465bc9d",
+    "semantic_hash": ""
+  },
+  "frontend/src/three/gauntlet/materials.ts": {
+    "mtime": 1797486171.098578,
+    "seen": 1797680722.8846269,
+    "ast_hash": "d36c8f475ba0f3507f3b544abf68f1ff",
+    "semantic_hash": ""
+  },
+  "frontend/src/three/gauntlet/socketAnchors.ts": {
+    "mtime": 1797486683.9205694,
+    "seen": 1797680722.8846269,
+    "ast_hash": "ff4a73b23e4a8bf0c0dbeec308c2441b",
+    "semantic_hash": ""
+  },
+  "frontend/src/three/gemMaterial.ts": {
+    "mtime": 1797689784.989961,
+    "seen": 1797689908.7468457,
+    "ast_hash": "8f36ffb65c030b87a3b748baf62b448d",
+    "semantic_hash": ""
+  },
+  "frontend/src/three/landingTransform.test.ts": {
+    "mtime": 1797511055.7147343,
+    "seen": 1797680722.8846269,
+    "ast_hash": "9c31a75d650314402bcbf544355e4be1",
+    "semantic_hash": ""
+  },
+  "frontend/src/three/landingTransform.ts": {
+    "mtime": 1797510956.9384232,
+    "seen": 1797680722.8846269,
+    "ast_hash": "99ef8554537ecdb95d99fe0940fe578b",
+    "semantic_hash": ""
+  },
+  "frontend/src/three/normalize.ts": {
+    "mtime": 1797434182.2865233,
+    "seen": 1797680722.8846269,
+    "ast_hash": "083777f38a9b2f971fb8e672dd4bd6ba",
+    "semantic_hash": ""
+  },
+  "frontend/src/three/useAssetAvailability.ts": {
+    "mtime": 1797486157.9119258,
+    "seen": 1797680722.8846269,
+    "ast_hash": "afc2bf1b661e0bf9a26f40b76c667c6e",
+    "semantic_hash": ""
+  },
+  "frontend/src/types/thanos.ts": {
+    "mtime": 1797428407.976889,
+    "seen": 1797680722.8846269,
+    "ast_hash": "e5490b082bf7059e27d4743e7d489efb",
+    "semantic_hash": ""
+  },
+  "frontend/src/vite-env.d.ts": {
+    "mtime": 1797426562.7308369,
+    "seen": 1797680722.8846269,
+    "ast_hash": "0352474ba2918efe13895edbc3780d94",
+    "semantic_hash": ""
+  },
+  "frontend/tsconfig.json": {
+    "mtime": 1797426461.295723,
+    "seen": 1797680722.8846269,
+    "ast_hash": "c15559539ff8cf728febadf36aa20418",
+    "semantic_hash": ""
+  },
+  "frontend/vite.config.ts": {
+    "mtime": 1797429759.5914857,
+    "seen": 1797680722.8846269,
+    "ast_hash": "50caa46ab35e9b6d98e559268c9b25e4",
+    "semantic_hash": ""
+  },
+  "render.yaml": {
+    "mtime": 1797490767.4565625,
+    "seen": 1797680722.8846269,
+    "ast_hash": "32492ece00f0621f6c3b895d606457fd",
+    "semantic_hash": ""
+  },
+  "scripts/check_secrets.py": {
+    "mtime": 1797490392.3150377,
+    "seen": 1797680722.8846269,
+    "ast_hash": "613787ab22973beb0cc92ab2f687f401",
+    "semantic_hash": ""
+  },
+  "vercel.json": {
+    "mtime": 1797490767.0189717,
+    "seen": 1797680722.8846269,
+    "ast_hash": "e71b83cfaa0b4e07ba25b32819e98636",
+    "semantic_hash": ""
+  },
+  "README.md": {
+    "mtime": 1797490792.2525024,
+    "seen": 1797680722.8846269,
+    "ast_hash": "670a744ea82316ec28b863c042f74dd6",
+    "semantic_hash": ""
+  },
+  "backend/requirements.txt": {
+    "mtime": 1797427179.6725016,
+    "seen": 1797680722.8846269,
+    "ast_hash": "5e8340eac2283a7af43358db99be980a",
+    "semantic_hash": ""
+  },
+  "frontend/index.html": {
+    "mtime": 1797684784.014743,
+    "seen": 1797684878.2053232,
+    "ast_hash": "5d86b687d48c7f24817fade1d0b6635d",
+    "semantic_hash": ""
+  },
+  "frontend/public/assets/README.md": {
+    "mtime": 1797490792.6367967,
+    "seen": 1797680722.8846269,
+    "ast_hash": "a87ef49a5d7b7bca13536aacf4511448",
+    "semantic_hash": ""
+  },
+  "frontend/src/three/StoneGemCanvas.tsx": {
+    "mtime": 1797686813.251343,
+    "seen": 1797687023.3936713,
+    "ast_hash": "14692c57eb528043f147411ba9ede93d",
+    "semantic_hash": ""
+  },
+  "frontend/public/assets/logo-gauntlet-favicon.png": {
+    "mtime": 1797684774.8145366,
+    "seen": 1797684878.206335,
+    "ast_hash": "a0eeb2d2b4500f3dd281244af5c4fdc4",
+    "semantic_hash": ""
+  },
+  "frontend/public/assets/logo-gauntlet.png": {
+    "mtime": 1797684774.5637171,
+    "seen": 1797684878.206335,
+    "ast_hash": "d91d0242730ee916fc89494ea42d6caf",
+    "semantic_hash": ""
+  },
+  "frontend/src/three/ChamberStoneScene.tsx": {
+    "mtime": 1797689795.0779178,
+    "seen": 1797689908.7341056,
+    "ast_hash": "cc820ec32415f36d18f40ac090a1d0d5",
+    "semantic_hash": ""
+  },
+  "backend/app/naming.py": {
+    "mtime": 1797690423.0262847,
+    "seen": 1797691023.1047475,
+    "ast_hash": "9970c52d548756fdf55dbcecbef0c742",
+    "semantic_hash": ""
+  },
+  "frontend/src/lib/modelName.ts": {
+    "mtime": 1797690463.9031806,
+    "seen": 1797691023.117587,
+    "ast_hash": "62c3c60f82cf8a31c01ecd3566b27a10",
+    "semantic_hash": ""
+  }
+}
