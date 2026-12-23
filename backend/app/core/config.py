@@ -48,7 +48,7 @@ class Settings(BaseSettings):
     )
     thanos_max_request_bytes: int = 10 * 1024 * 1024
     thanos_rate_limit_per_minute: int = 120
-    thanos_auto_seed_on_startup: bool = False
+    thanos_auto_seed_on_startup: bool = True
     thanos_require_auth: Optional[bool] = Field(
         default=None,
         validation_alias=AliasChoices("THANOS_REQUIRE_AUTH"),
