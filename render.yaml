@@ -9,6 +9,8 @@ services:
     envVars:
       - key: THANOS_ENV
         value: production
+      - key: THANOS_AUTO_SEED_ON_STARTUP
+        value: "true"
       - key: THANOS_SECRET_KEY
         sync: false
       # Optional: rotate JWT independently of THANOS_SECRET_KEY. If omitted,
