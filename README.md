@@ -287,6 +287,16 @@ python scripts/check_secrets.py
 
 ---
 
+## 🌐 Live Deployment
+
+- Frontend: https://thanos-frontend.onrender.com
+- Backend: https://thanos-backend-52pg.onrender.com
+- API docs: https://thanos-backend-52pg.onrender.com/docs
+
+The frontend is served as a Render static site and the backend as a Render Docker web service. The backend seeds the curated model roster (`backend/models/thanors_roster.json`) on startup; the live registry currently has seven OpenRouter models. Free Render web services spin down after inactivity, and the SQLite database is ephemeral on the free plan, so users/conversations reset on redeploy/restart. Provider credentials are configured in Render.
+
+---
+
 ## 🚧 Project Status
 
 THANOS has completed its core implementation and engineering validation phases.
@@ -302,9 +312,9 @@ THANOS has completed its core implementation and engineering validation phases.
 | Authentication and security hardening   | Implemented      |
 | Automated test suites                   | Implemented      |
 | Deployment templates                    | Available        |
-| Live public deployment                  | Not yet verified |
+| Live public deployment                  | Live (free tier) |
 
-The repository includes Render, Vercel, Docker, and CI configuration templates. A live hosted deployment has not yet been provisioned and verified.
+The repository includes Render, Vercel, Docker, and CI configuration templates; the live deployment is documented above.
 
 ---
 
@@ -318,7 +328,7 @@ The repository includes Render, Vercel, Docker, and CI configuration templates. 
 - [x] Connect execution state to the 3D experience.
 - [x] Implement authentication and security hardening.
 - [x] Complete deployment configuration (Render, Vercel, Docker, CI).
-- [ ] Provision and verify a live public deployment.
+- [x] Provision and verify a live public deployment.
 - [ ] Continue visual refinement and cross-device performance optimization.
 
 ---

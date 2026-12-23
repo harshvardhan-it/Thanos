@@ -18,7 +18,7 @@ services:
       # - key: THANOS_JWT_SECRET
       #   sync: false
       - key: THANOS_CORS_ORIGINS
-        value: https://your-thanos-frontend.vercel.app
+        value: https://thanos-frontend.onrender.com
       - key: THANOS_CHAT_PER_USER_PER_MINUTE
         value: "20"
       - key: THANOS_CHAT_PER_USER_PER_DAY
