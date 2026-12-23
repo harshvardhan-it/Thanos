@@ -320,6 +320,8 @@ The repository includes Render, Vercel, Docker, and CI configuration templates; 
 
 ## 🛠️ Roadmap
 
+### Completed
+
 - [x] Build the interactive 3D Infinity Gauntlet.
 - [x] Create six custom gemstone assets.
 - [x] Implement multi-provider AI integrations.
@@ -328,18 +330,26 @@ The repository includes Render, Vercel, Docker, and CI configuration templates; 
 - [x] Connect execution state to the 3D experience.
 - [x] Implement authentication and security hardening.
 - [x] Complete deployment configuration (Render, Vercel, Docker, CI).
-- [x] Provision and verify a live public deployment.
+- [x] Provision and verify a live public deployment (Render static frontend + Docker backend).
+- [x] Seed the curated model roster in the deployed container and verify the model list.
+
+### Next
+
 - [ ] Continue visual refinement and cross-device performance optimization.
+- [ ] Move SQLite to persistent storage or external Postgres so data survives redeploys.
+- [ ] Add automated smoke checks for the live deployment.
 
 ---
 
 ## 👨‍💻 About the Project
 
-THANOS is an independent engineering project exploring how multi-model AI systems can be presented through immersive and interactive interfaces.
+THANOS is an independent engineering project exploring how multi-model AI systems can be presented through immersive and interactive interfaces. It pairs a procedural Three.js Infinity Gauntlet with a FastAPI orchestration backend: six stone-specific capabilities, hosted NVIDIA NIM/OpenRouter/Hugging Face providers, streaming execution, failover, and a model registry seeded from a curated roster.
 
 The goal is simple:
 
 **Make AI orchestration something people can see, interact with, and experience — not just another conversation window.**
+
+The live app runs on Render's free tier: a static frontend and a Docker backend, with the curated model roster seeded at startup. Free-tier SQLite is ephemeral, so account/conversation data resets on redeploy/restart; persistent storage is the next engineering step. See Live Deployment above for the public links.
 
 Built with curiosity, engineering, and a little Infinity Gauntlet inspiration.
 
