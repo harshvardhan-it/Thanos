@@ -1,6 +1,7 @@
 """FastAPI application entrypoint for Project THANOS."""
 
 from contextlib import asynccontextmanager
+from pathlib import Path
 from typing import AsyncIterator
 
 from fastapi import FastAPI, Request
@@ -23,7 +24,8 @@ from app.core.middleware import (
 )
 from app.core.usage import UsageLimiter
 from app.monitoring.health_monitor import HealthMonitorService
-from app.registry.seeder import seed_models_from_configured_providers
+from app.registry.seeder import seed_models_from_configured_providers, seed_models_from_file
+from app.registry.service import ModelRegistryService
 
 
 @asynccontextmanager
@@ -32,7 +34,13 @@ async def lifespan(app: FastAPI) -> AsyncIterator[None]:
     settings = get_settings()
     if settings.thanos_auto_seed_on_startup:
         try:
-            await seed_models_from_configured_providers()
+            registry = ModelRegistryService()
+            if not await registry.list_models():
+                roster = Path(__file__).resolve().parent.parent / "models" / "thanors_roster.json"
+                if roster.exists():
+                    await seed_models_from_file(roster)
+                else:
+                    await seed_models_from_configured_providers()
         except Exception:
             # Startup stays resilient even if an external catalog endpoint is unreachable.
             pass
