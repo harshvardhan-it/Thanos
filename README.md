@@ -4,6 +4,8 @@
 
 THANOS brings six specialized AI capabilities together through an interactive 3D Infinity Gauntlet. Each Infinity Stone represents a different intelligence role, working with hosted AI models to analyze prompts, route tasks, execute inference, and coordinate responses.
 
+**Instagram project post:** [View on Instagram](https://www.instagram.com/p/DhSxiilAUs6/)
+
 This isn't just another AI chat interface. It's an experiment in combining **immersive 3D interaction, multi-model AI orchestration, real-time streaming, and intelligent failover** into one cohesive experience.
 
 ---
