@@ -33,7 +33,7 @@ export function EnergyTrails({
       const chamber = getChamberTransform(stoneId, isMobile, aspect, 'execution')
       const start = new THREE.Vector3(
         chamber.position[0],
-        chamber.position[1] - 0.38,
+        chamber.position[1] - (isMobile ? 0.08 : 0.34),
         chamber.position[2] + 0.08,
       )
       const end = new THREE.Vector3(
@@ -41,7 +41,11 @@ export function EnergyTrails({
         altarPosition[1] - 0.12,
         altarPosition[2] - 0.25,
       )
-      const control = new THREE.Vector3(chamber.position[0] * 0.35, 0.72, -0.45)
+      const control = new THREE.Vector3(
+        chamber.position[0] * 0.35,
+        isMobile ? (chamber.position[1] + altarPosition[1]) * 0.5 + 0.22 : 0.72,
+        -0.45,
+      )
       const curve = new THREE.QuadraticBezierCurve3(start, control, end)
       const geometry = new THREE.BufferGeometry().setFromPoints(curve.getPoints(28))
       const material = new THREE.LineBasicMaterial({
@@ -64,7 +68,7 @@ export function EnergyTrails({
         outer: new THREE.Line(geometry, outerMaterial),
       }
     })
-  }, [executionMode, aspect, altarPosition[0], altarPosition[1], altarPosition[2]])
+  }, [executionMode, aspect, isMobile, altarPosition[0], altarPosition[1], altarPosition[2]])
 
   useEffect(
     () => () => {

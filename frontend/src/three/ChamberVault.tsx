@@ -243,12 +243,35 @@ function CosmicSpecimenChamber({
   const glowTex = useMemo(() => getCosmicGlowTexture(), [])
 
   const chamberScale = executionMode
-    ? 0.78
+    ? isMobile
+      ? 0.48
+      : aspect < 1.15
+        ? 0.68
+        : 0.78
     : isMobile
       ? 0.56
       : aspect < 1.15
         ? 0.8
         : 1.0
+  const plaqueWidth = useMemo(() => {
+    const fovRad = THREE.MathUtils.degToRad(38)
+    const execCamZ = isMobile
+      ? Math.max(6.75, 5.05 / Math.max(aspect, 0.56))
+      : aspect < 1.15
+        ? 10.2
+        : aspect < 1.48
+          ? 9.45
+          : 8.85
+    const dz = Math.max(1, execCamZ - layout.position[2])
+    const visibleH = 2 * dz * Math.tan(fovRad / 2)
+    const pxPerUnit = size.height / Math.max(visibleH, 0.1)
+    if (isMobile) {
+      const maxEdgeHalf = size.width / 2 - Math.abs(layout.position[0]) * pxPerUnit - 10
+      return Math.round(THREE.MathUtils.clamp(maxEdgeHalf * 1.9, 78, 96))
+    }
+    const desktopSpacing = aspect < 1.15 ? 1.1 : aspect < 1.42 ? 1.22 : 1.26
+    return Math.round(THREE.MathUtils.clamp(desktopSpacing * pxPerUnit * 0.86, 76, 112))
+  }, [aspect, isMobile, layout.position, size.height, size.width])
   const lore = STONE_STORYTELLING[stone.id]
   const isIdle = executionMode && !isChanneled && !isAssembled && !isAssemblingThis
   const focusDimmed = isDimmedByFocus || isIdle
@@ -480,35 +503,34 @@ function CosmicSpecimenChamber({
             />
           </mesh>
 
-          {/* HTML plaque anchored directly below plinth front lip, sized so adjacent pedestals never overlap */}
+          {/* HTML plaque top-anchored directly below plinth front lip, sized to never overlap adjacent pedestals */}
           <Html
-            position={[0, -0.89, 0.42]}
-            center
-            style={{ pointerEvents: 'none' }}
+            position={[0, -0.77, 0.42]}
+            style={{ pointerEvents: 'none', transform: 'translate3d(-50%, 0, 0)' }}
           >
             <div
               style={{
-                width: 112,
+                width: plaqueWidth,
                 background: 'rgba(11,10,12,0.92)',
                 border: '1px solid rgba(198,161,91,0.38)',
                 borderRadius: 6,
-                padding: '3px 5px',
+                padding: isMobile ? '2.5px 4px' : '3px 5px',
                 color: '#F8EFE4',
                 fontFamily: 'ui-monospace, SFMono-Regular, Menlo, monospace',
-                fontSize: 7.5,
-                lineHeight: 1.3,
-                letterSpacing: '0.05em',
+                fontSize: isMobile ? 7 : 7.5,
+                lineHeight: isMobile ? 1.25 : 1.3,
+                letterSpacing: isMobile ? '0.03em' : '0.05em',
                 textAlign: 'center',
                 boxShadow: '0 0 18px rgba(198,161,91,0.12)',
               }}
             >
-              <div style={{ color: '#c6a15b', fontSize: 7.5, whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis' }}>
+              <div style={{ color: '#c6a15b', fontSize: isMobile ? 7 : 7.5, whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis' }}>
                 {lore.number} | {stone.name}
               </div>
-              <div style={{ fontSize: 7, color: '#e8d9c4', whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis' }}>
+              <div style={{ fontSize: isMobile ? 6.5 : 7, color: '#e8d9c4', whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis' }}>
                 {lore.artifact}
               </div>
-              <div style={{ color: statusColor, fontSize: 6.5, opacity: statusOpacity + 0.1 }}>
+              <div style={{ color: statusColor, fontSize: isMobile ? 6 : 6.5, opacity: statusOpacity + 0.1 }}>
                 {statusLabel}
               </div>
             </div>

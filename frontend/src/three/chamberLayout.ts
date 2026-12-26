@@ -23,7 +23,7 @@ export function getExecutionAltarPose(isMobile: boolean): {
   scale: number
 } {
   return isMobile
-    ? { position: [0, 0.92, -0.55], scale: 0.72 }
+    ? { position: [0, 0.38, -0.55], scale: 0.8 }
     : { position: GAUNTLET_EXECUTION_ALTAR_POSITION, scale: GAUNTLET_EXECUTION_ALTAR_SCALE }
 }
 
@@ -87,8 +87,8 @@ export function getChamberTransform(
   if (isMobile) {
     const col = index % 2 // 0 (left of Gauntlet) or 1 (right of Gauntlet)
     const row = Math.floor(index / 2) // 0, 1, 2
-    const x = col === 0 ? -1.35 : 1.35
-    const y = mode === 'execution' ? 0.62 - row * 0.58 : 0.96 - row * 0.68
+    const x = col === 0 ? (mode === 'execution' ? -1.14 : -1.35) : mode === 'execution' ? 1.14 : 1.35
+    const y = mode === 'execution' ? 1.26 - row * 1.18 : 0.96 - row * 0.68
     const z = 0.25
     return {
       stoneId,
@@ -100,7 +100,7 @@ export function getChamberTransform(
 
   if (mode === 'execution') {
     // Six smaller pedestal chambers in one row, lowered to leave the gauntlet dominant.
-    const spacing = aspect < 1.15 ? 1.02 : aspect < 1.42 ? 1.14 : 1.1
+    const spacing = aspect < 1.15 ? 1.1 : aspect < 1.42 ? 1.22 : 1.26
     const x = (index - 2.5) * spacing
     const norm = (index - 2.5) / 2.5
     const z = 0.38 + norm * norm * 0.08
@@ -156,9 +156,10 @@ export function getOverviewCameraPose(aspect: number, isMobile: boolean): Camera
  */
 export function getExecutionCameraPose(aspect: number, isMobile: boolean): CameraTargetPose {
   if (isMobile) {
+    const distance = Math.max(6.75, 5.05 / Math.max(aspect, 0.56))
     return {
-      position: new THREE.Vector3(0, 0.3, 7.0),
-      lookAt: new THREE.Vector3(0, 0.55, 0),
+      position: new THREE.Vector3(0, -0.06, distance),
+      lookAt: new THREE.Vector3(0, -0.06, 0),
     }
   }
   const distance = aspect < 1.15 ? 10.2 : aspect < 1.48 ? 9.45 : 8.85

@@ -1,0 +1,12 @@
+{
+  "name": "thanos",
+  "main": "worker/src/index.ts",
+  "compatibility_date": "2026-01-01",
+  "assets": {
+    "directory": "./frontend/dist",
+    "binding": "ASSETS"
+  },
+  "vars": {
+    "BACKEND_URL": "https://thanos-backend-52pg.onrender.com"
+  }
+}
